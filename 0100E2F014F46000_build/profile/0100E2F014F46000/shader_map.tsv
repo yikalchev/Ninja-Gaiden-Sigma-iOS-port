@@ -1,0 +1,23 @@
+# kind: evidence  NINJA GAIDEN Σ shaders (provisional profile) (GLSLC in RomFS + main) → control section + code area keys (dm/gfx/tools/shader_split.py)
+# column 5 records where each key first appears; this game has no PC version to pair with
+package	index	stage	dm_ctl_sha16	source
+vs_main.bin	0	vertex	ed6a148ff8a04d3c	main#GLSLC@0xab4230
+ps_main.bin	0	pixel	acd18caa96d03443	main#GLSLC@0xab5430
+ps_main.bin	1	pixel	0282bcb2b9275637	main#GLSLC@0xab6258
+ps_main.bin	2	pixel	82aa6e4edefd8c3b	main#GLSLC@0xab7298
+ps_main.bin	3	pixel	cdd5794a6ef6f42f	main#GLSLC@0xab8400
+ps_main.bin	4	pixel	7b401a19f315dc2a	main#GLSLC@0xab9568
+ps_main.bin	5	pixel	bfe8ef86432d7246	main#GLSLC@0xaba6d0
+ps_main.bin	6	pixel	5252e39930535135	main#GLSLC@0xabb838
+ps_main.bin	7	pixel	aaa824b66660f8dc	main#GLSLC@0xabc718
+ps_main.bin	8	pixel	2c5cb9ae0d1d3c9c	main#GLSLC@0xabd758
+ps_main.bin	9	pixel	0c902d9eeeb2f345	main#GLSLC@0xabe798
+ps_main.bin	10	pixel	a0d7ccbaa49c7b8c	main#GLSLC@0xabf7d8
+ps_main.bin	11	pixel	8d6ab154cec7f091	main#GLSLC@0xac18d0
+vs_main.bin	1	vertex	080319f0a172bc6d	main#RAW@runtime_nvn/080319f0a172bc6d
+vs_main.bin	2	vertex	701a00328dc4e593	main#RAW@runtime_nvn/701a00328dc4e593
+ps_main.bin	12	pixel	724f309747bef1c4	main#RAW@runtime_nvn/724f309747bef1c4
+vs_main.bin	3	vertex	c503b92794d0ac47	main#RAW@runtime_nvn/c503b92794d0ac47
+ps_main.bin	13	pixel	c527fd5e06c9e976	main#RAW@runtime_nvn/c527fd5e06c9e976
+ps_main.bin	14	pixel	e9fe29509f365323	main#RAW@runtime_nvn/e9fe29509f365323
+ps_main.bin	15	pixel	fe0754ccccc93ca2	main#RAW@runtime_nvn/fe0754ccccc93ca2

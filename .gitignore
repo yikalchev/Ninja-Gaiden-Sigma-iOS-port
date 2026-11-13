@@ -1,0 +1,43 @@
+# Local system and Python files
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+# Private game inputs and credentials
+/source/*
+!/source/.gitkeep
+*.keys
+*.keys.*
+*.key
+*.nsp
+*.xci
+*.nsz
+*.xcz
+*.ncz
+*.nca
+*.nso
+*.nro
+*.tik
+*.p12
+*.pfx
+*.mobileprovision
+.env
+.env.*
+# Local builds and captured game-derived shader data
+/IPAs/
+/build-support/shader-dump/
+/0100E2F014F46000_build/*
+!/0100E2F014F46000_build/profile/
+*.ipa
+*.app/
+*.metallib
+*.air
+*.dSYM/
+*.log
+RomFS/
+romfs/
+ExeFS/
+exefs/
+
+# Generated iOS project resources (includes local extracted font)
+/build-support/native-port-source/dm/ios/Gen/
