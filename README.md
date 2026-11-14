@@ -22,7 +22,7 @@ The included concept artwork is promotional illustration and is not a captured g
 
 ## Features
 
-- Native iPhone and iPad app package distributed as an IPA; no JIT activation is intended.
+- Native iPhone and iPad app package distributed as an IPA; no JIT activation is required.
 - On-screen controls with editable placement and size, saved layouts, and reset-to-default controls.
 - Xbox, PlayStation, and Nintendo Switch button-label presets, plus support for external controllers.
 - Automatic touch-control visibility behavior when an external controller connects or disconnects.
