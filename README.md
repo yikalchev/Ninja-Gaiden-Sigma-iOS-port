@@ -4,7 +4,7 @@
 
 **An unofficial native iOS port in active development**
 
-<img src="assets/art-sigma.png" alt="Ninja Gaiden Sigma concept artwork showing iPhone, iPad, and Mac gameplay mockups" width="100%">
+<img src="assets/art-sigma.png" alt="Ninja Gaiden Sigma concept artwork showing iPad and iPhone gameplay mockups" width="100%">
 
 *Unofficial project · Concept artwork*
 
