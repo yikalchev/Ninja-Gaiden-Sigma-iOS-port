@@ -1,15 +1,29 @@
-# Local macOS / Python files
-.DS_Store
-__pycache__/
-*.py[cod]
-.venv/
-
-# Private game inputs, account credentials, and signing material
+# Private development implementation and build setup
+/native-port-source/
+/build-support/*
+!/build-support/app-icon.png
 /source/*
 !/source/.gitkeep
-*.keys
-*.keys.*
-*.key
+/shader-dump/
+/rebuild-*.command
+/*_build/
+/IPAs/
+/promo/
+/output/
+/Release/
+/build/
+/dist/
+/DerivedData/
+*.ipa
+*.app/
+*.metallib
+*.air
+*.dSYM/
+*.log
+*.ctl
+*.code
+
+# Game inputs and extracted data
 *.nsp
 *.xci
 *.nsz
@@ -19,31 +33,27 @@ __pycache__/
 *.nso
 *.nro
 *.tik
+RomFS/
+romfs/
+ExeFS/
+exefs/
+
+# Credentials, provisioning and personal configuration
+*.keys
+*.keys.*
+*.key
+*.pem
 *.p12
 *.pfx
 *.mobileprovision
 .env
 .env.*
+*.xcuserstate
+xcuserdata/
 
-# Private native-port implementation and per-game build configuration
-/build-support/native-port-source/
-/build-support/shader-dump/
-/build-support/env.txt
-/build-support/README.md
-/build-support/build-info.json
-/0100E2F014F46000_build/
-/rebuild-ipa.command
-/source/0100E2F014F46000_build/
+# Local metadata and caches
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
 
-# Build output and derived resources are delivered through Releases
-/IPAs/
-*.ipa
-*.app/
-*.metallib
-*.air
-*.dSYM/
-*.log
-RomFS/
-romfs/
-ExeFS/
-exefs/

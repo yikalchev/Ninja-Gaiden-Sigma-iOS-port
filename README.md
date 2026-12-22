@@ -8,7 +8,7 @@
 
 *Unofficial project · Concept artwork*
 
-[Releases](https://github.com/yikalchev/ninja-gaiden-sigma-ios/releases) · [Issues](https://github.com/yikalchev/ninja-gaiden-sigma-ios/issues)
+[Releases](https://github.com/yikalchev/Ninja-Gaiden-Sigma-iOS-port/releases) · [Issues](https://github.com/yikalchev/Ninja-Gaiden-Sigma-iOS-port/issues)
 
 </div>
 
@@ -35,7 +35,7 @@ Feature availability and stability can vary by device and game state. This is an
 
 ## Requirements and compatibility
 
-- **iPhone or iPad with iOS/iPadOS 26 or later** for the current graphics runtime. The Xcode app target is set to iOS 16 for development and compatibility testing, but that deployment setting alone does not make the Metal 4 renderer usable on older systems.
+- **iPhone or iPad with iOS/iPadOS 26 or later** for the current graphics runtime. The current IPA declares iOS 26.0 as its minimum OS version.
 - **Metal 4 capable Apple hardware.** Apple documents Metal 4 support on A14 Bionic and later iPhone/iPad chips and Apple M1 and later Mac chips. Actual game performance and compatibility are device-specific. [Apple: Discover Metal 4](https://developer.apple.com/videos/play/wwdc2025/205/)
 - Sufficient free storage for the app, game data, update, and generated runtime files.
 - A legally obtained compatible copy of the game and matching update. Game content and console keys are not included in this repository or IPA. The app uses the supported in-app import flow for external game data.
@@ -44,7 +44,7 @@ Feature availability and stability can vary by device and game state. This is an
 
 ## Downloads
 
-Use the latest package in [GitHub Releases](https://github.com/yikalchev/ninja-gaiden-sigma-ios/releases). The IPA is a test build and may require signing and sideloading with your own trusted tools. Release notes will identify the build and known limitations.
+Use the latest package in [GitHub Releases](https://github.com/yikalchev/Ninja-Gaiden-Sigma-iOS-port/releases). The current IPA version is **v1.0.2** (`NinjaGaidenSigma-SharedUI.ipa`, 32.1 MiB, built 2026-11-22). It may require signing and sideloading with your own trusted tools. Release notes will identify the build and known limitations.
 
 ## Project files and attribution
 
