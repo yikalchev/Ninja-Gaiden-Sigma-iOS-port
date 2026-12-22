@@ -44,7 +44,7 @@ Feature availability and stability can vary by device and game state. This is an
 
 ## Downloads
 
-Use the latest package in [GitHub Releases](https://github.com/yikalchev/Ninja-Gaiden-Sigma-iOS-port/releases). The current IPA version is **v1.0.2** (`NinjaGaidenSigma-SharedUI.ipa`, 32.1 MiB, built 2026-11-22). It may require signing and sideloading with your own trusted tools. Release notes will identify the build and known limitations.
+Use the latest package in [GitHub Releases](https://github.com/yikalchev/Ninja-Gaiden-Sigma-iOS-port/releases). The current IPA version is **v1.0.2** (`NinjaGaidenSigma.ipa`, 32.1 MiB, built 2026-11-22). It may require signing and sideloading with your own trusted tools. Release notes will identify the build and known limitations.
 
 ## Project files and attribution
 
